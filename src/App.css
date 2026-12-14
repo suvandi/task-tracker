@@ -21,6 +21,7 @@ body {
 .app-title {
   margin: 0 0 20px;
   font-size: 1.5rem;
+  color: #1f2937;
 }
 
 .task-form {
