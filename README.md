@@ -1,16 +1,33 @@
-# React + Vite
+# React Task Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A beginner-friendly task management web application built from scratch to learn modern React fundamentals, clean component architecture, and Git workflows.
 
-Currently, two official plugins are available:
+## What I'm Practicing in This Project
+- **React Core Concepts:** Component composition, passing props down, lifting state up, and handling events.
+- **State & Derived Data:** Managing array state immutably with `useState` and computing filtered views without redundant state.
+- **Project Architecture:** Separating concerns into modular UI components (`src/components/`), pure JavaScript helper functions (`src/utils/`), and dedicated stylesheets.
+- **Version Control:** Feature-branch workflows (`main` vs. `refactor/*`) and atomic commits with Git and GitHub.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Add new tasks with controlled form inputs
+- Toggle task completion status
+- Delete tasks
+- Filter tasks by **All**, **Active**, and **Completed** views with a live remaining task counter
 
-## React Compiler
+## Tech Stack
+- **React** (bootstrapped with **Vite**)
+- **JavaScript (ES6+)**
+- **CSS3**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Project Structure
+```text
+src/
+├── components/
+│   ├── FilterBar.jsx      # View filters and remaining task counter
+│   ├── TaskForm.jsx       # Controlled input for adding tasks
+│   └── TaskItem.jsx       # Individual task row
+├── utils/
+│   └── taskFilters.js     # Pure filtering and counting helpers
+├── App.css                # Application styling
+├── App.jsx                # Top-level state and layout coordinator
+└── main.jsx               # Entry point
